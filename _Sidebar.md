@@ -6,5 +6,6 @@
 ### 사용 가이드
 
 - [안내 방송 기능](https://github.com/DongminL/gogo-dino-kids-cafe-annc/wiki/Announcement-Play-Guide)
+  - [커스텀 안내 방송 기능](https://github.com/DongminL/gogo-dino-kids-cafe-annc/wiki/Custom-Announcement-Create-Guide)
 - [배경 음악 기능](https://github.com/DongminL/gogo-dino-kids-cafe-annc/wiki/Background-Music-Guide)
 - [자동 재생 시간대 설정](https://github.com/DongminL/gogo-dino-kids-cafe-annc/wiki/Auto-Play-Time-Range-Settings-Guide)
