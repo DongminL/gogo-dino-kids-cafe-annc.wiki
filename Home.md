@@ -7,4 +7,4 @@
 Windows 환경에서 실행되는 Electron 기반 데스크톱 앱으로, 키즈 카페 운영에 필요한 안내 방송을 자동으로 재생합니다. <br>
 정해진 시간에 방송이 자동 재생되며, 배경 음악 재생도 함께 지원합니다.
 
-![메인 화면](https://github.com/user-attachments/assets/1e8b11cb-9140-4e5d-b4d1-7e4836291114)
+![메인 화면](https://github.com/user-attachments/assets/aaefb8f9-0bd1-428f-9b75-b18203bff868)
